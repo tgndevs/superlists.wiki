@@ -1,0 +1,24 @@
+# Goal
+
+This is a Django project to exemplify how important is including testing into your software projects.
+
+# Guide
+
+To deal with this project, we would need to complete these steps to build the guide of the project. All these steps may be candidate of being git branches.
+
+Gruide proposal:
+
+1. Create a Django app, hello-world-like app. Pull request.
+1. Transform it to a web calculator with sum operation. Pull request.
+1. Link it to heroku and deploy it.
+1. Update calculator and make sum operation behave wrong. Pull request. See what happens in production (heroku).
+1. Add unitary tests for calculator. Pull request. Correct code to pass tests. Update production (heroku).
+1. Update calculator with modification that break unitary tests. Pull request. Check that it does not pass tests.
+1. Add test coverage. Pull request. Require % to pass tests (?). Add tests if necessary.
+1. Add linter. Pull request. Pass linter checkings.
+
+# Branches
+
+For any key step in the process of building this tested project we will be building branches and pull requests to exemplify the tasks being developed on each step.
+
+The content of the process itself will be detailed in the README.md of the branch. The README.md of a branch for a specific step will include the content of the prior step and it will extend the content correspondingly.
