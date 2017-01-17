@@ -2,6 +2,30 @@
 
 This is a Django project to exemplify how important is including testing into your software projects.
 
+# Getting started with the Django app
+
+## Install dependencies
+For Production or Development environment:
+```
+pip3 install -r requirements.txt
+```
+
+For testing environment:
+
+    pip3 install -r requirements-test.txt
+
+## Prepare the database:
+To initialise the database execute:
+```
+python3 manage.py migrate
+```
+
+## Run server
+To run the server execute:
+```
+python3 manage.py runserver 0.0.0.0:8000
+```
+
 # Guide
 
 To deal with this project, we would need to complete these steps to build the guide of the project. All these steps may be candidate of being git branches.
