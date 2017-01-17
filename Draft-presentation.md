@@ -5,3 +5,7 @@
   - Contract testing
   - Functional testing
   - Regression testing
+  - Code Style
+- CI integrations
+  - Mail
+  - Slack
