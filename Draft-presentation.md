@@ -9,3 +9,4 @@
 - CI integrations
   - Mail
   - Slack
+- CD
