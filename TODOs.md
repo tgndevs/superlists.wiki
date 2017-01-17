@@ -1,6 +1,6 @@
 ### APP
 
-- [ ] Create hello world app
+- [x] Create hello world app
 
 ### PR
 
@@ -22,11 +22,11 @@
 
 ### Guide style (code)
 
-- [ ] Configure codeclimate
-- [ ] Check if is working
+- [x] Configure codeclimate
+- [x] Check if is working
 - [ ] Create PR missing something
 
 ### CD
 
-- [ ] Configure Heroku
+- [x] Configure Heroku
 - [ ] Configure hook autodeploy depending CI
