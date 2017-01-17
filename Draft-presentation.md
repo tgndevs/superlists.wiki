@@ -1,4 +1,7 @@
-# Slide 1 
-
-- potato 1 
-- potato 2
+- Importance of testing
+- Types of tests
+  - Unit testing
+  - Integration testing
+  - Contract testing
+  - Functional testing
+  - Regression testing
