@@ -3,16 +3,24 @@
 This is a Django project to exemplify how important is including testing into your software projects.
 
 # Getting started with the Django app
+[![Build Status](https://travis-ci.org/tgndevs/testing-example.svg?branch=master)](https://travis-ci.org/tgndevs/testing-example)
+[![Coverage Status](https://coveralls.io/repos/github/tgndevs/testing-example/badge.svg?branch=master)](https://coveralls.io/github/tgndevs/testing-example?branch=master)
+[![Code Climate](https://codeclimate.com/github/tgndevs/testing-example/badges/gpa.svg)](https://codeclimate.com/github/tgndevs/testing-example)
+[![AUR](https://img.shields.io/aur/license/yaourt.svg)]()
+
+Heroku deployment: https://testing-example.herokuapp.com 
 
 ## Install dependencies
+
 For Production or Development environment:
 ```
 pip3 install -r requirements.txt
 ```
 
 For testing environment:
-
-    pip3 install -r requirements-test.txt
+```
+pip3 install -r requirements-test.txt
+```
 
 ## Prepare the database:
 To initialise the database execute:
